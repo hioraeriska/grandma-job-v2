@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-const opening = "Grandma, I make strangers famous online;";
-const payoff = "I posted your soup once, and 40,000 now call you their grandma.";
+const opening = "Grandma, I test voice assistants;";
+const payoff = "yours ignores me, obeys you, and just ordered forty lemons.";
 const line = `${opening} ${payoff}`;
 
 const words = line.trim().split(/\s+/).length;
